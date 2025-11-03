@@ -1,0 +1,111 @@
+
+
+
+C - datatypes
+---
+int a = 10 ;
+int a[3] = {10,20,30};
+float b = 34.43;
+char c = 'z';
+double
+long
+short
+
+
+Everything in python is object
+and Every object contains methods 
+
+
+python - objects
+-----
+number
+string 
+list
+tuple 
+dictionary 
+set
+
+
+
+number
+------
+number can be integer or decimal or octal or hexa.
+
+
+val = 10 
+aval = 34.43
+
+
+string 
+------
+string is defined in single or double or triple quotes.
+
+aname = 'python programming'
+bname = "java programming"
+cname = """unix shell scripting"""
+
+
+list ( array in C )
+-----
+list contains set of elements.
+Elements can be numbers or strings or any combination.
+list is defined in [].
+
+alist = [10,20,30,40]
+blist = ["java","oracle","unix"]
+clist = [30,45.43,"java"]
+
+
+tuple  ( immutable unchangeable uneditable )
+------
+tuple contains set of elements.
+Elements can be numbers or strings or any combination.
+tuple is defined in ().
+*** Elements inside tuple cant be modified directly *****
+
+
+atup = (30,40,50,50)
+btup = ("java","unix")
+ctup = ("java","oracle",20.45)
+
+
+dictionary ( json  hash   hashmap   map  items pairs )
+-----------
+dictionary contains key-value pairs 
+dictionary is defined in {}.
+In dictionary, keys are unique 
+               key would be number or string to identify the value
+               value can be number or string or list or tuple or any object.
+
+syntax:  object = { key:value , key:value , key:value }
+example:   book = { "chap1":10 , "chap2":20 ,"chap3":30 }
+           data = {1:2,3:4,5:6}
+           book = { "chap1":["rita","US"] , "chap2":["sita","UK"] }
+
+
+index 
+------
+chap1  10
+chap2. 20
+chap3  30
+chap4  40
+chap5  40 
+
+
+
+
+set ( venn diagrams)
+----
+set is UNORDERED collection of UNIQUE item of SAME type.
+set is defined in {}.
+
+
+aset = {10,10,10,20,20,20,30,30}
+
+
+operations:
+union
+intersection
+subset
+superset
+difference
